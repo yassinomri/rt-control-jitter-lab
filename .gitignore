@@ -1,0 +1,5 @@
+*.o
+jitlab
+tests/test_lab
+results/trace_tmp.csv
+__pycache__/
